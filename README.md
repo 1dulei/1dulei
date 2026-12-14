@@ -1,10 +1,10 @@
 # Hi, I'm Du Lei (杜雷)
 
-**高级测试工程师 · AI 质量工程与多端测试架构 | Senior QA Engineer**  
-`Beijing, China` · [Personal Site (1dulei.github.io)](https://1dulei.github.io) · [Email](mailto:a1437699690@163.com) · `8+ Years in Multi-Platform QA`
+**高级测试工程师 · AI 应用评测 / Vibe Testing 测试工程化 / 多端质量负责人 | Senior QA Engineer**  
+`Beijing, China` · [Personal Site (1dulei.github.io)](https://1dulei.github.io) · [Email](mailto:a1437699690@163.com) · `6+ Years in Multi-Platform QA`
 
 > **务实防漏测 · 低维护巡检 · 明确边界与局限。**  
-> 8 年多端软件质量保障经验（**51Talk 无忧英语 → 龙湖集团 → 红本科技**）。以下三个仓库均基于日常测试痛点脱敏后独立实现的个人开源工具，不含任何公司代码或数据。
+> 6 年+ 多端软件质量保障与 AI 应用测试实战（**龙湖集团 → 红本科技**）：独立负责多端（Android 平板 / 微信小程序 / 双 Web 后台 / 服务端）100+ 版本平稳交付（0 起少儿内容合规与资损级重大事故）、沉淀 300+ 条教育问答与 AI 生图评测用例（上线前拦截 20+ 次退化）并完成内部 MCP 工具服务验收；日常用 `Codex / Antigravity` 落地 Vibe Testing。以下三个仓库均基于日常测试痛点脱敏后独立实现的个人开源工具，不含任何公司代码或数据。
 
 ---
 
@@ -20,7 +20,7 @@
 
 ### Core QA Stack
 
-- **AI 功能测试与提效**：问答助手准确性与合规验收 · AI 生图敏感词过滤测试 · 提示词退化对比 · AI 辅助需求盲区拆解
-- **多端测试与左移**：Android 学习平板 / App / 双 Web 后台 / 服务端全链路测试策略 · 状态机与权限边界挖掘 · 提测分支变更风险走读 · 准入准出门禁
-- **接口、数据与移动端专项**：RESTful 接口测试（越权/幂等） · `Charles / Mitmproxy` 抓包与弱网模拟 · `MySQL` 数据一致性核查 · `Redis` · `Android ADB / Monkey / Crash 定位`
+- **AI 功能测试与 Vibe Testing**：问答助手准确性与合规验收 · AI 生图敏感词过滤 · MCP 工具权限与写操作二次确认测试 · `Codex / Antigravity` 辅助测试提效与 AI 脚本假断言审查
+- **多端测试与左移**：Android 双代学习平板 / 微信小程序 / 双 Web 后台 / 服务端测试交付 · 状态流转梳理 · 提测代码 Diff 浏览与公共页面多分支防漏
+- **接口、数据与代码辅助排障**：RESTful 接口测试（双账号越权/幂等/假 200） · `Charles / Mitmproxy` 抓包弱网模拟 · `MySQL / Redis` 落库核查 · 结合前后端代码辅助定位疑难问题
 - **自动化巡检与工具**：`Python 3.11` · `Playwright` · `Pytest` · 后台被动接口检查 · `Linux` 日志排查 · `GitHub Actions` CI 集成
